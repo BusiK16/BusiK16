@@ -1,30 +1,67 @@
-## Hi, I'm Busisiwe Khoza 👋
+# Hi, I'm Busisiwe Khoza 👋
 
-### Data Analyst | SQL | Python | Power BI | Excel | Databricks
+### Aspiring Data Analyst | SQL | Python | Power BI | Excel | Databricks
 
 Welcome to my GitHub!
 
-I am a Data Analyst student with BrightLearn who enjoys transforming raw data into insights that can help answer real business questions and support better decision-making.
+I'm an aspiring Data Analyst currently developing my skills through BrightLearn's Data Analytics and Data Science programme and hands-on projects.
 
-My journey into Data Analytics has been a hands-on one with BrightLearn. I started building my SQL fundamentals and gradually moved into working with real datasets, analyzing business problems, creating dashboards, and learning how to communicate insights through data.
+My journey into data analytics has been driven by an interest in understanding data, identifying patterns and solving business problems. I've been building practical experience through projects involving data exploration, cleaning, transformation, SQL querying, business analysis and dashboard development.
 
-Along the way, I have worked with SQL, Excel, Power Bi and Databricks, and I am now expanding my knowledge into Advanced Data Analytics and Machine Learning. 
+### 🚀 My Data Analytics Journey
 
-I believe that becoming a good data analyst is not only about knowing the tools - it is about learning how to ask the right questions, investigate the data, and explain what the data is telling you.
+I've worked on projects across retail, sales, customer behaviour and business performance, using data to investigate questions and communicate meaningful insights.
 
-https://busisiwe-builds-a-story.lovable.app (Data Analytics Website)
+My current technical toolkit includes:
+
+- **Data Analysis:** Python, Pandas, SQL
+- **Business Intelligence:** Power BI, Excel
+- **Data Platforms:** Databricks
+- **Other Tools:** Git, GitHub, Jupyter Notebook
+
+I'm also expanding my knowledge in Advanced Data Analytics, Machine Learning and AI applications in data analytics.
+
+### 📊 Featured Projects
+
+Some of the practical projects I've worked on:
+
+- **Shop Performance Analysis:** Exploring online retail performance, customer behaviour, product sales and revenue.
+- **Bright Coffee Sales Analysis:** Investigating sales trends, product performance and peak trading periods.
+- **FreshMart Retail Investigation:** Analysing supermarket transactions and investigating changes in customer purchasing behaviour.
+- **Retail Data Genie Agent:** Exploring AI-powered data analysis using SQL and Databricks.
+- **Credit Risk Analysis:** Exploring data preprocessing, feature selection and introductory machine learning.
+
+Explore my repositories to see my work, analytical process and continued development.
+
+### 🎓 Background
+
+I hold a Bachelor of Education in the Senior and FET Phase from the University of the Witwatersrand, graduating **Cum Laude** and receiving a **Wits Merit Scholarship**.
+
+My background in education has helped me develop communication, research, critical-thinking and problem-solving skills that I continue to apply in my transition into data analytics.
+
+### 🌐 Explore My Portfolio
+
+I've created a personal portfolio to showcase my projects, technical skills, professional background and journey into data analytics.
+
+**[Visit My Data Analytics Portfolio →](https://busisiwe-builds-a-story.lovable.app)**
+
+### 🤝 Let's Connect
+
+- **Portfolio:** https://busisiwe-builds-a-story.lovable.app
+- **LinkedIn:** https://www.linkedin.com/in/busisiwe-khoza-387255224
+- **GitHub:** https://github.com/BusiK16
+- **Email:** khozabusisiwe950@gmail.com
+
+I believe that good data analytics is not just about knowing the tools. It's about asking the right questions, investigating the data and communicating insights that support better decisions.
+
+Thanks for visiting my profile! 👋
+
+---
 
 <!--
-**BusiK16/BusiK16** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**BusiK16/BusiK16** is a special repository because its README.md appears on your GitHub profile.
+-->
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
